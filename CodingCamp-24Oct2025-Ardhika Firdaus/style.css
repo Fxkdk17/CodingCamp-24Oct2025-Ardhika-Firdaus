@@ -1,0 +1,76 @@
+/* Gaya dasar untuk aplikasi */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+}
+
+
+h1 {
+    text-align: center;
+}
+
+
+#todoForm {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+#todoForm input[type="text"],
+#todoForm input[type="date"] {
+    padding: 8px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+#todoForm button {
+    padding: 8px 16px;
+    border: none;
+    background-color: #007BFF;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+#todoForm button:hover {
+    background-color: #0056b3;
+}
+
+
+#filterInput {
+    display: block;
+    margin: 0 auto 20px;
+    padding: 8px;
+    width: 50%;
+    max-width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+
+#todoList {
+    list-style: none;
+    padding: 0;
+    max-width: 600px;
+    margin: 0 auto;
+}
+#todoList li {
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#todoList li button {
+    background-color: #dc3545;
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+#todoList li button:hover {
+    background-color: #a71d2a;
+}
